@@ -35,7 +35,7 @@ Teaching
 
 Services
 ------
-- I am a TPC member of DAC'26, RTSS'24, DAC'24, RTSS BP track, RTAS industrial track, Euro DSD
+- I am a TPC member of DAC'27, DAC'26, RTSS'24, DAC'24, RTSS BP track, RTAS industrial track, Euro DSD
 - I am a frequent reviewer of RTSS, DAC, RTAS, EMSOFT, DATE, LCETS, ICCAD, CODE+ISSS, RTCAS, MICPRO, TCAD, JSA.
 
 
