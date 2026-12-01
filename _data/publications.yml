@@ -1,3 +1,9 @@
+- year: 2027
+  type: conference
+  label: AAAI'27
+  rank: CCF-A
+  citation: |-
+    Xiangyi Wang, Tianyu He, Xingjian Li, **Shuai Zhao**; "Scheduling Motion and Computation Workloads via Local Geometry for Energy-Efficient Robot Navigation", AAAI Conference on Artificial Intelligence, Montréal, Canada, 2027.
 - year: 2026
   type: conference
   label: RTSS'26
